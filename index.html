@@ -277,7 +277,7 @@ const Pkt = {
  *  TEMPLATE & UI
  * ======================================================================== */
 const Tpl = {
-  header: (title, right) => `<header class="top"><div class="grow"><h1>${esc(title || 'Ujian Digital')}</h1><small>SD Negeri 1 Godegan</small></div>${right ?? (App.ses?.viaKode ? '<button type="button" class="btn ghost" data-act="keluar_kode">Keluar</button>' : '<a class="btn ghost" href="index.html">Kembali ke SIS</a>')}</header>`,
+  header: (title, right) => `<header class="top"><div class="grow"><h1>${esc(title || 'Ujian Digital')}</h1><small>SD Negeri 1 Godegan</small></div>${right ?? (App.ses?.viaKode ? '<button type="button" class="btn ghost" data-act="keluar_kode">Keluar</button>' : '<a class="btn ghost" href="https://sd1godegan.github.io/sis/">Kembali ke SIS</a>')}</header>`,
   page: (body, title, right) => Tpl.header(title, right) + `<main class="wrap">${body}</main>`,
   msg: (title, text, extra = '') => `<div class="card center"><h2>${esc(title)}</h2><p class="mute">${esc(text)}</p>${extra}</div>`,
   skeleton: () => '<div class="sk"></div><div class="sk"></div>',
